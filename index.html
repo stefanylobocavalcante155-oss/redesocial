@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Rede Social de Camisas Universitárias</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonte Serif Bold Italic -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background-color: #f8f6f2; /* off-white */
+      color: #333; /* cinza escuro */
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #f8f6f2;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h1 {
+      font-style: italic;
+      font-weight: bold;
+    }
+
+    .search {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 250px;
+    }
+
+    .icons span {
+      margin-left: 15px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    .sidebar {
+      width: 200px;
+      padding: 20px;
+      border-right: 1px solid #ddd;
+    }
+
+    .sidebar h3 {
+      margin-bottom: 10px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 8px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    .sidebar a:hover {
+      color: black;
+    }
+
+    .feed {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+    }
+
+    .price {
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
+
+    button {
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: black;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #333;
+    }
+
+    .btn-light {
+      background: #e0e0e0;
+    }
+
+    .btn-light:hover {
+      background: #cfcfcf;
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .search {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>UniShirts</h1>
+  <input class="search" type="text" placeholder="Buscar cursos...">
+  <div class="icons">
+    <span>👤</span>
+    <span>🛒</span>
+    <span>🔔</span>
+  </div>
+</header>
+
+<div class="container">
+  
+  <div class="sidebar">
+    <h3>Categorias</h3>
+    <a href="#">TI</a>
+    <a href="#">Direito</a>
+    <a href="#">Enfermagem</a>
+    <a href="#">Engenharia</a>
+  </div>
+
+  <div class="feed">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Camisa ADS">
+      <h2>Análise e Desenvolvimento de Sistemas</h2>
+      <p class="price">R$ 59,90</p>
+      <div class="actions">
+        <button class="btn-light">❤️ Curtir</button>
+        <button class="btn-light">💬 Comentar</button>
+        <button class="btn-primary">Comprar</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Camisa Direito">
+      <h2>Direito</h2>
+      <p class="price">R$ 64,90</p>
+      <div class="actions">
+        <button class="btn-light">❤️ Curtir</button>
+        <button class="btn-light">💬 Comentar</button>
+        <button class="btn-primary">Comprar</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
